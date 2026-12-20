@@ -11,7 +11,6 @@
 
 #define STUDENT_ID "2026-2-60-209"
 
-/* Prints a section header with the student ID in it */
 static void section(const char *title)
 {
     printf("\n=== [ID: %s] %s ===\n", STUDENT_ID, title);
