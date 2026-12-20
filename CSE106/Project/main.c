@@ -1,3 +1,6 @@
+//Name: Md. Jahidul Islam
+//ID: 2026-2-60-209
+
 #define __USE_MINGW_ANSI_STDIO 1   
 
 #include <stdio.h>
